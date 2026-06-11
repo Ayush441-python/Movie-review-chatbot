@@ -1,0 +1,12 @@
+langchain
+langserve[all]
+langchain-community
+langchain-huggingface
+langchain-core
+langchain-groq
+google-genai
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
